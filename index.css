@@ -1,0 +1,100 @@
+ /* --- RESET & ACCESSIBILITY ROOT --- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #f4f7f5;
+            color: #2d3748;
+            line-height: 1.6;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* --- RESPONSIVE CONTAINER --- */
+        .container {
+            width: 100%;
+            max-width: 800px;
+            background-color: #ffffff;
+            padding: 24px;
+            border-radius: 12px;
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        /* --- TYPOGRAPHY --- */
+        h1 {
+            color: #1a4332;
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.1rem;
+            color: #4a5568;
+            margin-top: 16px;
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        /* --- RESPONSIVE VIDEO WRAPPER --- */
+        .video-wrapper {
+            position: relative;
+            width: 100%;
+            border-radius: 8px;
+            overflow: hidden;
+            background-color: #000;
+            transition: max-height 0.4s ease-out, opacity 0.3s ease;
+            max-height: 600px; 
+            opacity: 1;
+        }
+
+        /* Smoothly collapses the video out of layout layout */
+        .video-wrapper.hidden {
+            max-height: 0;
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        video {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* --- BUTTON LAYOUT --- */
+        .action-btn {
+            background-color: #2f855a;
+            color: white;
+            font-size: 1rem;
+            font-weight: 600;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+            margin-bottom: 15px;
+            width: 100%;
+        }
+
+        .action-btn:focus-visible {
+            outline: 3px solid #b84e12;
+            outline-offset: 2px;
+        }
+
+        .action-btn:hover {
+            background-color: #22543d;
+        }
+
+        /* Responsive adaptation for larger screens */
+        @media (min-width: 600px) {
+            body, .container { padding: 40px; }
+            h1 { font-size: 2.5rem; }
+            .action-btn { width: auto; }
+        }
